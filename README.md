@@ -69,3 +69,8 @@ node setup.mjs codex ../my-content-agent
 - Если нужен отдельный MCP, API или сервис, подключай его самостоятельно и только после проверки требований скилла. Установщик не настраивает ключи и аккаунты.
 
 Документация: [Codex](https://developers.openai.com/codex/) · [Claude Code](https://code.claude.com/docs/en/skills).
+
+
+## Отдельный практикум: автоматический монтаж видео
+
+[Пошаговая инструкция по AutoMontage-Agent](AUTOMONTAGE.md) — установка, проверочный деморолик, монтаж собственного видео, preview и готовый MP4. [Репозиторий движка](https://github.com/gerasenkovaleksey-blip/AutoMontage-Agent).
