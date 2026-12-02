@@ -74,3 +74,8 @@ node setup.mjs codex ../my-content-agent
 ## Отдельный практикум: автоматический монтаж видео
 
 [Пошаговая инструкция по AutoMontage-Agent](AUTOMONTAGE.md) — установка, проверочный деморолик, монтаж собственного видео, preview и готовый MP4. [Репозиторий движка](https://github.com/gerasenkovaleksey-blip/AutoMontage-Agent).
+
+
+## HyperFrames: учебный монтаж без обязательного API
+
+[Подготовка учебной версии, анализ референсов и локальный Whisper](HYPERFRAMES.md). Отдельный комплект ещё проходит подготовку; это не инструкция установки AutoMontage-Agent.
